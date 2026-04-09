@@ -1,0 +1,46 @@
+{
+    "Grilled Cheese": {
+        "ingredients": {
+            "bread": {
+                "amount": 100,
+                "unit": "g",
+                "nutrition": {
+                    "calories": 0,
+                    "protein": 0,
+                    "fat": 0,
+                    "carbs": 0,
+                    "fiber": 0
+                }
+            },
+            "cheddar_cheese": {
+                "amount": 100,
+                "unit": "g",
+                "nutrition": {
+                    "calories": 0,
+                    "protein": 0,
+                    "fat": 0,
+                    "carbs": 0,
+                    "fiber": 0
+                }
+            },
+            "butter": {
+                "amount": 20,
+                "unit": "g",
+                "nutrition": {
+                    "calories": 717,
+                    "protein": 0.9,
+                    "fat": 81.1,
+                    "carbs": 0.1,
+                    "fiber": 0
+                }
+            }
+        },
+        "yield": 1,
+        "instructions": "",
+        "nutrition": {},
+        "description": "Classic grilled cheese",
+        "category": "sandwiches",
+        "source": "bestsellers",
+        "base_price": 4.99
+    }
+}

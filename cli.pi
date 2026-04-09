@@ -1,0 +1,51 @@
+from modules import (
+    unit_converter,
+    file_exporter,  # not directly used in menu, but imported for completeness
+    ingredient_manager,
+    recipe_scaler,
+    batch_costing,
+    customer_manager,
+    order_manager,
+    nutrition_database,
+    utils,
+)
+
+def main_menu():
+    utils.ensure_directories_and_files()
+
+    while True:
+        print("\nELNORA BAKERY OPERATIONS TOOLKIT")
+        print("--------------------------------")
+        print("1. Recipes")
+        print("2. Batch Costing")
+        print("3. Ingredient Manager")
+        print("4. Unit Converter")
+        print("5. Customer Manager")
+        print("6. Order Manager")
+        print("7. Nutrition Database")
+        print("8. Exit")
+
+        choice = input("Select an option: ").strip()
+
+        if choice == "1":
+            recipe_scaler.menu()
+        elif choice == "2":
+            batch_costing.menu()
+        elif choice == "3":
+            ingredient_manager.menu()
+        elif choice == "4":
+            unit_converter.menu()
+        elif choice == "5":
+            customer_manager.menu()
+        elif choice == "6":
+            order_manager.menu()
+        elif choice == "7":
+            nutrition_database.menu()
+        elif choice == "8":
+            print("Goodbye!")
+            break
+        else:
+            print("Invalid choice")
+
+if __name__ == "__main__":
+    main_menu()

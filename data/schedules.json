@@ -1,0 +1,14 @@
+{
+    "cleaning": {
+        "daily": [],
+        "weekly": [],
+        "monthly": [],
+        "yearly": []
+    },
+    "maintenance": {
+        "daily": [],
+        "weekly": [],
+        "monthly": [],
+        "yearly": []
+    }
+}
