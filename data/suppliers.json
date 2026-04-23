@@ -1,1 +1,19 @@
-{}
+{
+    "Hutterites": {
+        "name": "Hutterites",
+        "contact_person": "Joe",
+        "email": "Joe@Huteerites@g.com",
+        "phone": "222-111-3333",
+        "address": "11",
+        "ingredients": [],
+        "payment_terms": "net 30",
+        "min_order": 222.0,
+        "delivery_time": "7",
+        "rating": 5.0,
+        "on_time_delivery_rate": 100.0,
+        "quality_rating": 5.0,
+        "notes": "Great Quality",
+        "active": true,
+        "added_date": "2026-04-21"
+    }
+}
